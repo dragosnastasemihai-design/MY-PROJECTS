@@ -1,0 +1,21 @@
+# Build artifacts
+dist/
+build/
+*.spec
+
+# PyInstaller temp files
+__pycache__/
+*.pyc
+*.pyo
+
+# Application runtime files (created when app runs)
+users.json
+audit_log.csv
+
+# Sample / output data
+factur_x_output/
+sample_data/
+
+# OS files
+.DS_Store
+Thumbs.db
